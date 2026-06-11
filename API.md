@@ -401,14 +401,16 @@ List of APIs:
 
 - `GithubIDContributions`: `{"api": "GithubIDContributions", "payload": {"github_id": "id"}}`.
   - Arguments:
-    - `github_id`: GitHub username for who you want to get numbe rof all CNCF related contributions.
+    - `github_id`: GitHub username for who you want to get the number of all CNCF related contributions.
   - Returns:
   ```
   {
-    "contributions": 16558
+    "contributions": 16558,
+    "issues": 247,
+    "prs": 1024
   }
   ```
-  - Example API call with arbitrary date range: `[BG=1] ./devel/api_github_id_contributions.sh lukaszgryglicki`.
+  - Example API call: `[BG=1] ./devel/api_github_id_contributions.sh lukaszgryglicki`.
 
 
 # Local API deployment and testing

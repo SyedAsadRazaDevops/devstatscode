@@ -1161,7 +1161,7 @@ func apiGithubIDContributions(info string, w http.ResponseWriter, payload map[st
 			jsoniter.NewEncoder(w).Encode(pl)
 			return
 		}
-		lib.Printf("%s: deleting cached values for %+v: %+v (age is %.0f >= %d)\n", apiName, key, data, age, CumulativeCountsCacheTTL)
+		lib.Printf("%s: deleting cached values for %+v: %+v (age is %.0f >= %d)\n", apiName, key, data, age, GithubIDContributionsCacheTTL)
 		githubIDContributionsCacheMtx.Lock()
 		delete(githubIDContributionsCache, key)
 		githubIDContributionsCacheMtx.Unlock()
